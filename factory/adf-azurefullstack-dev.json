@@ -1,0 +1,16 @@
+{
+	"name": "adf-azurefullstack-dev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2bb50e0d-88aa-466a-905a-5be93fe784b6",
+		"tenantId": "e2a39aa3-e507-4cb5-99d9-bdd2c988b418"
+	}
+}
